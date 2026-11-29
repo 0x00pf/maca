@@ -82,6 +82,7 @@ int
 maca_read_sections32 (MACA_OBJ *o) {
   Elf32_Shdr *s, *sstr;
   char       *str, *tmp;
+  MACA_CONF  *cfg = maca_util_get_conf();
   
   s = (Elf32_Shdr*)(o->p + o->s_off);
   
